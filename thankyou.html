@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmed — Organic Mart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/thankyou.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="home.html" class="brand"><img src="./images/logo1.jpeg" class="logo1">Organic Mart</a>
+      <div class="nav-actions">
+        <a href="cart.html" class="icon-btn" aria-label="Cart">🛒<span class="cart-badge">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="thankyou-page">
+    <div class="confetti-layer" id="confettiLayer"></div>
+
+    <div class="thankyou-card reveal in-view">
+      <div class="success-burst">✓</div>
+      <span class="eyebrow">Order #OM-48213</span>
+      <h1>Your order is on its way<br>to being picked.</h1>
+      <p>We'll text you the moment it leaves the sorting facility — usually within the hour.</p>
+
+      <div class="order-timeline">
+        <div class="step active"><span class="dot"></span>Order placed</div>
+        <div class="step"><span class="dot"></span>Picked & packed</div>
+        <div class="step"><span class="dot"></span>Out for delivery</div>
+        <div class="step"><span class="dot"></span>Delivered</div>
+      </div>
+
+      <div class="thankyou-actions">
+        <a href="shop.html" class="btn btn-primary">Continue shopping</a>
+        <a href="home.html" class="btn btn-outline">Back to home</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/thankyou.js"></script>
+</body>
+</html>

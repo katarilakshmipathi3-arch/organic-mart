@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Organic Mart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="home.html" class="brand"><img src="./images/logo1.jpeg" class="logo1">Organic Mart</a>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="shop.html" class="active">Shop</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-box">
+          <input type="text" id="shopSearch" placeholder="Search organic products…" aria-label="Search products">
+          <button aria-label="Search">🔍</button>
+        </div>
+        <a href="index.html" class="icon-btn" aria-label="Account">👤</a>
+        <a href="cart.html" class="icon-btn" aria-label="Cart">🛒<span class="cart-badge">0</span></a>
+        <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="menu-overlay"></div>
+  <nav class="mobile-menu">
+    <a href="home.html">Home</a><a href="shop.html">Shop</a>
+    <a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="index.html">Login</a>
+  </nav>
+
+  <main>
+    <section class="shop-hero container reveal">
+      <span class="eyebrow">Full catalog</span>
+      <h1>Shop the harvest</h1>
+      <p>Filter by category, certification, or price — everything below was picked within the last 48 hours.</p>
+    </section>
+
+    <section class="container shop-layout">
+
+      <!-- ================= FILTER SIDEBAR ================= -->
+      <aside class="filter-sidebar">
+        <div class="filter-group">
+          <h4>Category</h4>
+          <label class="checkbox-row"><input type="checkbox" name="cat" value="fruits" checked><span class="checkbox-box"></span>Fruits</label>
+          <label class="checkbox-row"><input type="checkbox" name="cat" value="vegetables" checked><span class="checkbox-box"></span>Vegetables</label>
+          <label class="checkbox-row"><input type="checkbox" name="cat" value="dairy" checked><span class="checkbox-box"></span>Dairy & Eggs</label>
+          <label class="checkbox-row"><input type="checkbox" name="cat" value="grains" checked><span class="checkbox-box"></span>Grains & Pulses</label>
+          <label class="checkbox-row"><input type="checkbox" name="cat" value="spices" checked><span class="checkbox-box"></span>Spices & Masala</label>
+        </div>
+
+        <div class="filter-group">
+          <h4>Price range</h4>
+          <input type="range" id="priceRange" min="0" max="500" value="500" class="range-input">
+          <div class="range-labels"><span>₹0</span><span class="mono" id="priceRangeValue">₹500</span></div>
+        </div>
+
+        <div class="filter-group">
+          <h4>Certification</h4>
+          <label class="checkbox-row"><input type="checkbox" id="organicOnly"><span class="checkbox-box"></span>Certified organic only</label>
+        </div>
+
+        <div class="filter-group">
+          <h4>Offers</h4>
+          <label class="checkbox-row"><input type="checkbox" id="saleOnly"><span class="checkbox-box"></span>On sale</label>
+        </div>
+
+        <button class="btn btn-outline" id="clearFilters" style="width:100%;">Clear filters</button>
+      </aside>
+
+      <!-- ================= PRODUCTS ================= -->
+      <div class="shop-main">
+        <div class="shop-toolbar">
+          <span class="mono" id="resultCount">12 products</span>
+          <select id="sortSelect" class="sort-select">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name-asc">Name: A–Z</option>
+          </select>
+        </div>
+
+        <div class="product-grid shop-grid" id="productGrid">
+
+          <article class="product-card" data-product-card data-id="apple-shimla" data-name="Organic Shimla Apples" data-price="199" data-cat="fruits" data-organic="true" data-sale="true" data-min-qty="1" data-max-qty="10">
+            <div class="img-frame product-thumb"><!-- IMAGE: product-apple.jpg | 1:1 | 700x700 --><img src="images/product-apple.jpg" alt="Shimla apples"><span class="badge badge-organic">Organic</span></div>
+            <p class="product-cat mono">Fruits</p><h3 class="product-name">Organic Shimla Apples</h3>
+            <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+            <div class="price-row"><span class="price-current mono" data-line-total>₹199</span><span class="price-old mono">₹249</span><span class="badge badge-sale">20% off</span></div>
+            <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+          </article>
+
+          <article class="product-card" data-product-card data-id="banana" data-name="Organic Bananas" data-price="59" data-cat="fruits" data-organic="true" data-sale="false" data-min-qty="1" data-max-qty="10">
+            <div class="img-frame product-thumb"><!-- IMAGE: product-banana.jpg | 1:1 | 700x700 --><img src="images/product-banana.jpg" alt="Bananas"><span class="badge badge-organic">Organic</span></div>
+            <p class="product-cat mono">Fruits</p><h3 class="product-name">Organic Bananas (dozen)</h3>
+            <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+            <div class="price-row"><span class="price-current mono" data-line-total>₹59</span></div>
+            <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+          </article>
+
+          <article class="product-card" data-product-card data-id="grapes" data-name="Green Seedless Grapes" data-price="120" data-cat="fruits" data-organic="true" data-sale="false" data-min-qty="1" data-max-qty="10">
+            <div class="img-frame product-thumb"><!-- IMAGE: product-grapes.jpg | 1:1 | 700x700 --><img src="images/product-grapes.jpg" alt="Grapes"><span class="badge badge-organic">Organic</span></div>
+            <p class="product-cat mono">Fruits</p><h3 class="product-name">Green Seedless Grapes</h3>
+            <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+            <div class="price-row"><span class="price-current mono" data-line-total>₹120</span></div>
+            <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+          </article>
+
+          <article class="product-card" data-product-card data-id="mango" data-name="Alphonso Mangoes" data-price="349" data-cat="fruits" data-organic="true" data-sale="false" data-min-qty="1" data-max-qty="10">
+            <div class="img-frame product-thumb"><!-- IMAGE: product-mango.jpg | 1:1 | 700x700 --><img src="images/product-mango.jpg" alt="Mangoes"><span class="badge badge-organic">Organic</span></div>
+            <p class="product-cat mono">Fruits</p><h3 class="product-name">Alphonso Mangoes (box of 6)</h3>
+            <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+            <div class="price-row"><span class="price-current mono" data-line-total>₹349</span></div>
+            <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+          </article>
+
+          <article class="product-card" data-product-card data-id="lady-finger" data-name="Lady Finger (Okra)" data-price="49" data-cat="vegetables" data-organic="true" data-sale="false" data-min-qty="1" data-max-qty="10">
+            <div class="img-frame product-thumb"><!-- IMAGE: product-ladyfinger.jpg | 1:1 | 700x700 --><img src="images/product-ladyfinger.jpg" alt="Lady finger"><span class="badge badge-organic">Organic</span></div>
+            <p class="product-cat mono">Vegetables</p><h3 class="product-name">Lady Finger (Okra) — 500g</h3>
+            <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+            <div class="price-row"><span class="price-current mono" data-line-total>₹49</span></div>
+            <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+          </article>
+
+          <article class="product-card" data-product-card data-id="cauliflower" data-name="Cauliflower" data-price="45" data-cat="vegetables" data-organic="true" data-sale="true" data-min-qty="1" data-max-qty="10">
+            <div class="img-frame product-thumb"><!-- IMAGE: product-cauliflower.jpg | 1:1 | 700x700 --><img src="images/product-cauliflower.jpg" alt="Cauliflower"><span class="badge badge-organic">Organic</span></div>
+            <p class="product-cat mono">Vegetables</p><h3 class="product-name">Cauliflower — 1 piece</h3>
+            <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+            <div class="price-row"><span class="price-current mono" data-line-total>₹45</span><span class="price-old mono">₹60</span><span class="badge badge-sale">25% off</span></div>
+            <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+          </article>
+
+          <article class="product-card" data-product-card data-id="cow-milk" data-name="A2 Cow Milk" data-price="89" data-cat="dairy" data-organic="true" data-sale="false" data-min-qty="1" data-max-qty="10">
+            <div class="img-frame product-thumb"><!-- IMAGE: product-milk.jpg | 1:1 | 700x700 --><img src="images/product-milk.jpg" alt="Cow milk"><span class="badge badge-organic">Organic</span></div>
+            <p class="product-cat mono">Dairy & Eggs</p><h3 class="product-name">A2 Cow Milk — 1L</h3>
+            <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+            <div class="price-row"><span class="price-current mono" data-line-total>₹89</span></div>
+            <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+          </article>
+
+          <article class="product-card" data-product-card data-id="eggs" data-name="Free-Range Eggs" data-price="110" data-cat="dairy" data-organic="true" data-sale="false" data-min-qty="1" data-max-qty="10">
+            <div class="img-frame product-thumb"><!-- IMAGE: product-eggs.jpg | 1:1 | 700x700 --><img src="images/product-eggs.jpg" alt="Eggs"><span class="badge badge-organic">Organic</span></div>
+            <p class="product-cat mono">Dairy & Eggs</p><h3 class="product-name">Free-Range Eggs (tray of 12)</h3>
+            <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+            <div class="price-row"><span class="price-current mono" data-line-total>₹110</span></div>
+            <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+          </article>
+
+          <article class="product-card" data-product-card data-id="brown-rice" data-name="Brown Rice" data-price="135" data-cat="grains" data-organic="true" data-sale="false" data-min-qty="1" data-max-qty="10">
+            <div class="img-frame product-thumb"><!-- IMAGE: product-brownrice.jpg | 1:1 | 700x700 --><img src="images/product-brownrice.jpg" alt="Brown rice"><span class="badge badge-organic">Organic</span></div>
+            <p class="product-cat mono">Grains & Pulses</p><h3 class="product-name">Brown Rice — 1kg</h3>
+            <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+            <div class="price-row"><span class="price-current mono" data-line-total>₹135</span></div>
+            <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+          </article>
+
+          <article class="product-card" data-product-card data-id="moong-dal" data-name="Moong Dal" data-price="145" data-cat="grains" data-organic="true" data-sale="true" data-min-qty="1" data-max-qty="10">
+            <div class="img-frame product-thumb"><!-- IMAGE: product-moongdal.jpg | 1:1 | 700x700 --><img src="images/product-moongdal.jpg" alt="Moong dal"><span class="badge badge-organic">Organic</span></div>
+            <p class="product-cat mono">Grains & Pulses</p><h3 class="product-name">Moong Dal — 1kg</h3>
+            <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+            <div class="price-row"><span class="price-current mono" data-line-total>₹145</span><span class="price-old mono">₹179</span><span class="badge badge-sale">19% off</span></div>
+            <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+          </article>
+
+          <article class="product-card" data-product-card data-id="cumin-seeds" data-name="Cumin Seeds" data-price="95" data-cat="spices" data-organic="true" data-sale="false" data-min-qty="1" data-max-qty="10">
+            <div class="img-frame product-thumb"><!-- IMAGE: product-cumin.jpg | 1:1 | 700x700 --><img src="images/product-cumin.jpg" alt="Cumin seeds"><span class="badge badge-organic">Organic</span></div>
+            <p class="product-cat mono">Spices & Masala</p><h3 class="product-name">Cumin Seeds — 200g</h3>
+            <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+            <div class="price-row"><span class="price-current mono" data-line-total>₹95</span></div>
+            <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+          </article>
+
+          <article class="product-card" data-product-card data-id="garlic" data-name="Garlic" data-price="65" data-cat="spices" data-organic="true" data-sale="false" data-min-qty="1" data-max-qty="10">
+            <div class="img-frame product-thumb"><!-- IMAGE: product-garlic.jpg | 1:1 | 700x700 --><img src="images/product-garlic.jpg" alt="Garlic"><span class="badge badge-organic">Organic</span></div>
+            <p class="product-cat mono">Spices & Masala</p><h3 class="product-name">Garlic — 250g</h3>
+            <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+            <div class="price-row"><span class="price-current mono" data-line-total>₹65</span></div>
+            <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+          </article>
+
+        </div>
+
+        <p class="no-results" id="noResults" style="display:none;">No products match your filters. <button class="link-muted" id="resetFromEmpty">Clear filters</button></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>© 2026 Organic Mart. All rights reserved.</span>
+      <span>Made with real soil 🌱</span>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

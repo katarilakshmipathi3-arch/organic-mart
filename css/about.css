@@ -1,0 +1,57 @@
+/* ============================================================
+   ABOUT PAGE STYLES
+   ============================================================ */
+.mono { font-family: var(--font-mono); }
+
+.story-hero { position: relative; height: 70vh; min-height: 420px; overflow: hidden; }
+.story-hero-img { position: absolute; inset: 0; border-radius: 0; height: 100%; }
+.story-hero-img img { width: 100%; height: 100%; object-fit: cover; }
+.story-hero::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(18,35,24,0.15), rgba(18,35,24,0.8));
+}
+.story-hero-overlay {
+  position: absolute; bottom: var(--space-xl); left: 0; right: 0;
+  padding: 0 var(--space-md);
+  max-width: 900px; margin: 0 auto; text-align: center; z-index: 2;
+}
+.logo1{
+  width:40px;
+  height:40px;
+  background-color:transparent
+}
+.story-hero-overlay h1 { color: var(--cream); margin-top: 0.6rem; font-size: clamp(2rem, 4.5vw, 3.2rem); }
+
+.story-intro { max-width: 720px; padding: var(--space-xl) var(--space-md); text-align: center; font-size: 1.15rem; color: var(--soil); margin: 0 auto; }
+
+/* ---------- Timeline ---------- */
+.timeline-section { padding: var(--space-lg) 0 var(--space-xl); }
+.timeline { display: flex; flex-direction: column; gap: var(--space-xl); margin-top: var(--space-lg); }
+.timeline-item {
+  display: grid;
+  grid-template-columns: 100px 280px 1fr;
+  gap: var(--space-md);
+  align-items: center;
+}
+.timeline-year { font-size: 1.3rem; color: var(--leaf); }
+.timeline-img-frame { aspect-ratio: 4/3; }
+.timeline-img-frame img { width: 100%; height: 100%; object-fit: cover; }
+.timeline-item h3 { margin-bottom: 0.4rem; }
+.timeline-item p { color: var(--soil); }
+
+/* ---------- Values ---------- */
+.values-section { background: var(--cream-dim); padding: var(--space-xl) 0; }
+.values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-lg); }
+.value-card { text-align: center; }
+.value-img { width: 160px; aspect-ratio: 1/1; margin: 0 auto var(--space-sm); }
+.value-card p { color: var(--soil); font-size: 0.92rem; max-width: 280px; margin: 0.5rem auto 0; }
+
+/* ---------- CTA ---------- */
+.story-cta { background: var(--forest); color: var(--cream); padding: var(--space-xl) 0; text-align: center; }
+.story-cta h2 { color: var(--cream); margin-bottom: var(--space-md); }
+
+@media (max-width: 860px) {
+  .timeline-item { grid-template-columns: 1fr; text-align: left; }
+  .timeline-year { font-size: 1.1rem; }
+  .values-grid { grid-template-columns: 1fr; }
+}

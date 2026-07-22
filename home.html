@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organic Mart — Farm-Fresh, Delivered</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="home.html" class="brand">
+        <img src="./images/logo1.jpeg" class="logo1">
+        <!-- IMAGE (optional, replaces brand-mark): logo-mark.png | ratio 1:1 | 120x120 -->
+        Organic Mart
+      </a>
+      <ul class="nav-links">
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-box">
+          <input type="text" placeholder="Search organic products…" aria-label="Search products">
+          <button aria-label="Search">🔍</button>
+        </div>
+        <a href="index.html" class="icon-btn" aria-label="Account">👤</a>
+        <a href="cart.html" class="icon-btn" aria-label="Cart">
+          🛒<span class="cart-badge">0</span>
+        </a>
+        <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="menu-overlay"></div>
+  <nav class="mobile-menu">
+    <a href="home.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">Our Story</a>
+    <a href="contact.html">Contact</a>
+    <a href="index.html">Login</a>
+  </nav>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="mesh-bg"><span></span><span></span><span></span></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Harvested this morning</span>
+          <h1>Real food,<br>from real soil<br><em class="gradient-text">to your door.</em></h1>
+          <p class="hero-sub">No cold storage theatrics. We pick what's ripe, pack it same-day, and get it to you before it forgets where it came from.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn-primary">Shop today's harvest</a>
+            <a href="about.html" class="btn btn-outline">How we farm</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong><span data-count-to="1200" data-count-suffix="+">0</span></strong><span>Partner farms</span></div>
+            <div><strong><span data-count-to="40" data-count-suffix=" min">0</span></strong><span>Avg. delivery, Hyderabad</span></div>
+            <div><strong><span data-count-to="4.8" data-count-suffix="★">0</span></strong><span>12,000+ reviews</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <!-- IMAGE: hero-main.jpg | ratio 4:5 (portrait) | min 1000x1250
+               Subject: hands holding a wooden crate of mixed fresh vegetables,
+               natural daylight, soil still visible on roots for realism -->
+          <div class="img-frame hero-frame">
+            <img src="images/hero-main.jpg" alt="Fresh organic produce crate">
+          </div>
+          <div class="hero-floating-card">
+            <!-- IMAGE: floating-tomato.png | ratio 1:1 | 300x300 | cutout/transparent -->
+            <img src="images/floating-tomato.png" alt="Tomatoes" class="float-img float-1">
+            <div class="float-text">
+              <span class="mono">Today</span>
+              <strong>Certified Organic</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-marquee">
+        <div class="marquee-track">
+          <span>🍅 Tomatoes</span><span>🥬 Greens</span><span>🥚 Free-range Eggs</span>
+          <span>🌾 Brown Rice</span><span>🧄 Garlic</span><span>🥛 A2 Cow Milk</span>
+          <span>🍋 Lemons</span><span>🍆 Brinjal</span>
+          <span>🍅 Tomatoes</span><span>🥬 Greens</span><span>🥚 Free-range Eggs</span>
+          <span>🌾 Brown Rice</span><span>🧄 Garlic</span><span>🥛 A2 Cow Milk</span>
+          <span>🍋 Lemons</span><span>🍆 Brinjal</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRUST BADGES ================= -->
+    <section class="trust-strip container reveal-stagger reveal">
+      <div class="trust-card">
+        <!-- IMAGE: icon-delivery.svg | ratio 1:1 | 80x80 -->
+        <div class="trust-icon">🚚</div>
+        <h3>Free & Fast</h3>
+        <p>Free delivery within 5km, ~40 min average</p>
+      </div>
+      <div class="trust-card">
+        <!-- IMAGE: icon-leaf.svg | ratio 1:1 | 80x80 -->
+        <div class="trust-icon">🌿</div>
+        <h3>100% Organic</h3>
+        <p>Every farm independently certified</p>
+      </div>
+      <div class="trust-card">
+        <!-- IMAGE: icon-price.svg | ratio 1:1 | 80x80 -->
+        <div class="trust-icon">₹</div>
+        <h3>Fair Pricing</h3>
+        <p>Direct from farm, no middlemen markup</p>
+      </div>
+      <div class="trust-card">
+        <!-- IMAGE: icon-guarantee.svg | ratio 1:1 | 80x80 -->
+        <div class="trust-icon">🛡️</div>
+        <h3>Quality Promise</h3>
+        <p>Not fresh? Full refund, no questions</p>
+      </div>
+    </section>
+
+    <!-- ================= CATEGORIES ================= -->
+    <section class="container category-section">
+      <div class="section-head reveal">
+        <span class="eyebrow">Browse</span>
+        <h2>Shop by category</h2>
+      </div>
+      <div class="category-grid reveal-stagger reveal">
+        <a href="shop.html?cat=fruits" class="category-card">
+          <!-- IMAGE: cat-fruits.jpg | ratio 1:1 | min 600x600 -->
+          <div class="img-frame"><img src="images/cat-fruits.jpg" alt="Fresh fruits"></div>
+          <h4>Fresh Fruits</h4><span>Seasonal & organic</span>
+        </a>
+        <a href="shop.html?cat=vegetables" class="category-card">
+          <!-- IMAGE: cat-vegetables.jpg | ratio 1:1 | min 600x600 -->
+          <div class="img-frame"><img src="images/cat-vegetables.jpg" alt="Fresh vegetables"></div>
+          <h4>Vegetables</h4><span>Farm fresh</span>
+        </a>
+        <a href="shop.html?cat=dairy" class="category-card">
+          <!-- IMAGE: cat-dairy.jpg | ratio 1:1 | min 600x600 -->
+          <div class="img-frame"><img src="images/cat-dairy.jpg" alt="Dairy and eggs"></div>
+          <h4>Dairy & Eggs</h4><span>Organic & free-range</span>
+        </a>
+        <a href="shop.html?cat=grains" class="category-card">
+          <!-- IMAGE: cat-grains.jpg | ratio 1:1 | min 600x600 -->
+          <div class="img-frame"><img src="images/cat-grains.jpg" alt="Grains and pulses"></div>
+          <h4>Grains & Pulses</h4><span>Whole & organic</span>
+        </a>
+        <a href="shop.html?cat=spices" class="category-card">
+          <!-- IMAGE: cat-spices.jpg | ratio 1:1 | min 600x600 -->
+          <div class="img-frame"><img src="images/cat-spices.jpg" alt="Spices and masala"></div>
+          <h4>Spices & Masala</h4><span>Traditional & pure</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED PRODUCTS ================= -->
+    <section class="container featured-section">
+      <div class="section-head reveal">
+        <span class="eyebrow">Today's harvest</span>
+        <h2>Fresh organic fruits</h2>
+      </div>
+      <div class="product-grid reveal-stagger reveal">
+
+        <article class="product-card" data-product-card data-id="apple-shimla" data-name="Organic Shimla Apples" data-price="199" data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <!-- IMAGE: product-apple.jpg | ratio 1:1 | min 700x700 | white/neutral bg -->
+            <img src="images/product-apple.jpg" alt="Organic Shimla apples">
+            <span class="badge badge-organic">Organic</span>
+          </div>
+          <p class="product-cat mono">Fruits</p>
+          <h3 class="product-name">Organic Shimla Apples</h3>
+          <p class="freshness mono">Harvested: Today</p>
+          <div class="qty-stepper">
+            <button data-step="-1" aria-label="Decrease quantity">−</button>
+            <span class="qty-value mono">1</span>
+            <button data-step="1" aria-label="Increase quantity">+</button>
+          </div>
+          <div class="price-row">
+            <span class="price-current mono" data-line-total>₹199</span>
+            <span class="price-old mono">₹249</span>
+            <span class="badge badge-sale">20% off</span>
+          </div>
+          <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+        </article>
+
+        <article class="product-card" data-product-card data-id="banana" data-name="Organic Bananas" data-price="59" data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <!-- IMAGE: product-banana.jpg | ratio 1:1 | min 700x700 -->
+            <img src="images/product-banana.jpg" alt="Organic bananas">
+            <span class="badge badge-organic">Organic</span>
+          </div>
+          <p class="product-cat mono">Fruits</p>
+          <h3 class="product-name">Organic Bananas (dozen)</h3>
+          <p class="freshness mono">Harvested: Yesterday</p>
+          <div class="qty-stepper">
+            <button data-step="-1" aria-label="Decrease quantity">−</button>
+            <span class="qty-value mono">1</span>
+            <button data-step="1" aria-label="Increase quantity">+</button>
+          </div>
+          <div class="price-row">
+            <span class="price-current mono" data-line-total>₹59</span>
+          </div>
+          <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+        </article>
+
+        <article class="product-card" data-product-card data-id="grapes" data-name="Green Seedless Grapes" data-price="120" data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <!-- IMAGE: product-grapes.jpg | ratio 1:1 | min 700x700 -->
+            <img src="images/product-grapes.jpg" alt="Green seedless grapes">
+            <span class="badge badge-organic">Organic</span>
+          </div>
+          <p class="product-cat mono">Fruits</p>
+          <h3 class="product-name">Green Seedless Grapes</h3>
+          <p class="freshness mono">Harvested: Today</p>
+          <div class="qty-stepper">
+            <button data-step="-1" aria-label="Decrease quantity">−</button>
+            <span class="qty-value mono">1</span>
+            <button data-step="1" aria-label="Increase quantity">+</button>
+          </div>
+          <div class="price-row">
+            <span class="price-current mono" data-line-total>₹120</span>
+          </div>
+          <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+        </article>
+
+        <article class="product-card" data-product-card data-id="mango" data-name="Alphonso Mangoes" data-price="349" data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <!-- IMAGE: product-mango.jpg | ratio 1:1 | min 700x700 -->
+            <img src="images/product-mango.jpg" alt="Alphonso mangoes">
+            <span class="badge badge-organic">Organic</span>
+          </div>
+          <p class="product-cat mono">Fruits</p>
+          <h3 class="product-name">Alphonso Mangoes (box of 6)</h3>
+          <p class="freshness mono">Harvested: Today</p>
+          <div class="qty-stepper">
+            <button data-step="-1" aria-label="Decrease quantity">−</button>
+            <span class="qty-value mono">1</span>
+            <button data-step="1" aria-label="Increase quantity">+</button>
+          </div>
+          <div class="price-row">
+            <span class="price-current mono" data-line-total>₹349</span>
+            <span class="badge badge-sale">Limited</span>
+          </div>
+          <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+        </article>
+
+      </div>
+      <div class="view-all-row reveal">
+        <a href="shop.html" class="btn btn-outline">View all products →</a>
+      </div>
+    </section>
+
+    <!-- ================= STORY STRIP ================= -->
+    <section class="story-strip reveal">
+      <div class="container story-strip-grid">
+        <div class="img-frame story-img blob-mask">
+          <!-- IMAGE: farmer-portrait.jpg | ratio 1:1 | min 900x900
+               Subject: a real farmer in a field, candid, not stock-photo posed -->
+          <img src="images/farmer-portrait.jpg" alt="Partner farmer in the field">
+        </div>
+        <div class="story-copy">
+          <span class="eyebrow">Why it tastes different</span>
+          <h2>We skip the warehouse.</h2>
+          <p>Most "organic" produce sits in cold storage for a week before it reaches a shelf. Ours leaves the farm the same morning it's picked, which is the only reason it tastes like anything.</p>
+          <a href="about.html" class="btn btn-accent">Read our story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="container testimonial-section">
+      <div class="section-head reveal">
+        <span class="eyebrow">Word of mouth</span>
+        <h2>What customers say</h2>
+      </div>
+      <div class="testimonial-grid reveal-stagger reveal">
+        <blockquote class="testimonial-card">
+          <p>"The tomatoes actually taste like tomatoes. I didn't think that was still possible from a delivery app."</p>
+          <footer>
+            <!-- IMAGE: avatar-1.jpg | ratio 1:1 | 120x120 -->
+            <div class="img-frame avatar"><img src="images/avatar-1.jpg" alt=""></div>
+            <div><strong>Priya R.</strong><span class="mono">Hyderabad</span></div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p>"Delivery in under 40 minutes and the eggs were genuinely free-range, not just labeled that way."</p>
+          <footer>
+            <!-- IMAGE: avatar-2.jpg | ratio 1:1 | 120x120 -->
+            <div class="img-frame avatar"><img src="images/avatar-2.jpg" alt=""></div>
+            <div><strong>Karthik M.</strong><span class="mono">Hyderabad</span></div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p>"Cancelled my supermarket subscription after a month. The price difference isn't even that big — the quality is."</p>
+          <footer>
+            <!-- IMAGE: avatar-3.jpg | ratio 1:1 | 120x120 -->
+            <div class="img-frame avatar"><img src="images/avatar-3.jpg" alt=""></div>
+            <div><strong>Anjali S.</strong><span class="mono">Secunderabad</span></div>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+    <section class="newsletter-section reveal">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>Get next week's harvest list</h2>
+          <p>One email a week. What's in season, what's on sale, nothing else.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" required placeholder="you@email.com" aria-label="Email address">
+          <button type="submit" class="btn btn-accent">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="home.html" class="brand" style="color:var(--cream)"><span class="brand-mark">OM</span>Organic Mart</a>
+        <p style="margin-top:1rem; opacity:0.75; max-width:320px;">Farm-direct groceries for Hyderabad. Picked at dawn, delivered before lunch.</p>
+        <div class="social-row" style="margin-top:1.2rem;">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Facebook">📘</a>
+        </div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html?cat=fruits">Fruits</a></li>
+          <li><a href="shop.html?cat=vegetables">Vegetables</a></li>
+          <li><a href="shop.html?cat=dairy">Dairy & Eggs</a></li>
+          <li><a href="shop.html?cat=grains">Grains & Pulses</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">Feedback</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Stay in the loop</h4>
+        <p style="opacity:0.75; font-size:0.9rem;">Weekly harvest list, no spam.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Organic Mart. All rights reserved.</span>
+      <span>Made with real soil 🌱</span>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script>
+    document.getElementById("newsletterForm")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      showToast("Subscribed! Check your inbox.", "success");
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

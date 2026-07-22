@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story — Organic Mart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="home.html" class="brand"><img src="./images/logo1.jpeg" class="logo1">Organic Mart</a>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html" class="active">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="index.html" class="icon-btn" aria-label="Account">👤</a>
+        <a href="cart.html" class="icon-btn" aria-label="Cart">🛒<span class="cart-badge">0</span></a>
+        <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="menu-overlay"></div>
+  <nav class="mobile-menu">
+    <a href="home.html">Home</a><a href="shop.html">Shop</a>
+    <a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="index.html">Login</a>
+  </nav>
+
+  <main>
+    <!-- ================= STORY HERO ================= -->
+    <section class="story-hero">
+      <!-- IMAGE: about-hero.jpg | ratio 16:9 | min 1920x1080
+           Subject: wide field shot at golden hour, farm workers in distance -->
+      <div class="img-frame story-hero-img">
+        <img src="images/about-hero.jpg" alt="Organic farm at golden hour">
+      </div>
+      <div class="story-hero-overlay reveal">
+        <span class="eyebrow" style="color:var(--cream)">Since 2019</span>
+        <h1>We started this because<br>supermarket "organic" lied to us.</h1>
+      </div>
+    </section>
+
+    <!-- ================= INTRO ================= -->
+    <section class="container story-intro reveal">
+      <p>Organic Mart began with a simple complaint: produce labeled "organic" that had clearly spent two weeks in a truck. So we went directly to farms, cut out every middle step we could, and built a delivery network that moves at the speed of actual food. Today we work with over 1,200 certified farms across Telangana and Andhra Pradesh.</p>
+    </section>
+
+    <!-- ================= TIMELINE ================= -->
+    <section class="container timeline-section">
+      <div class="section-head reveal">
+        <span class="eyebrow">How we got here</span>
+        <h2>From one cart to one city</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <span class="timeline-year mono">2019</span>
+          <div class="timeline-img-frame img-frame">
+            <!-- IMAGE: timeline-2019.jpg | ratio 4:3 | min 800x600 -->
+            <img src="images/timeline-2019.jpg" alt="Founders at first market stall">
+          </div>
+          <div>
+            <h3>One stall, one weekend market</h3>
+            <p>Two founders, a borrowed cart, and 12 farmer partners selling at a single Hyderabad weekend market.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <span class="timeline-year mono">2021</span>
+          <div class="timeline-img-frame img-frame">
+            <!-- IMAGE: timeline-2021.jpg | ratio 4:3 | min 800x600 -->
+            <img src="images/timeline-2021.jpg" alt="First delivery fleet">
+          </div>
+          <div>
+            <h3>First delivery fleet</h3>
+            <p>Five scooters, a rented warehouse, and same-day delivery across three neighborhoods.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <span class="timeline-year mono">2024</span>
+          <div class="timeline-img-frame img-frame">
+            <!-- IMAGE: timeline-2024.jpg | ratio 4:3 | min 800x600 -->
+            <img src="images/timeline-2024.jpg" alt="Modern sorting facility">
+          </div>
+          <div>
+            <h3>City-wide, 40-minute delivery</h3>
+            <p>A real sorting facility, 1,200+ partner farms, and delivery across all of Hyderabad in under 40 minutes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VALUES ================= -->
+    <section class="values-section reveal">
+      <div class="container values-grid">
+        <div class="value-card">
+          <div class="img-frame value-img blob-mask">
+            <!-- IMAGE: value-soil.jpg | ratio 1:1 | min 700x700 -->
+            <img src="images/value-soil.jpg" alt="Hands in soil">
+          </div>
+          <h3>Soil first</h3>
+          <p>We only work with farms practicing regenerative soil management — no synthetic fertilizer, ever.</p>
+        </div>
+        <div class="value-card">
+          <div class="img-frame value-img blob-mask">
+            <!-- IMAGE: value-fair.jpg | ratio 1:1 | min 700x700 -->
+            <img src="images/value-fair.jpg" alt="Farmer being paid">
+          </div>
+          <h3>Fair to farmers</h3>
+          <p>Farmers set their own prices. We don't negotiate them down — we negotiate logistics costs instead.</p>
+        </div>
+        <div class="value-card">
+          <div class="img-frame value-img blob-mask">
+            <!-- IMAGE: value-speed.jpg | ratio 1:1 | min 700x700 -->
+            <img src="images/value-speed.jpg" alt="Delivery rider">
+          </div>
+          <h3>Speed is the product</h3>
+          <p>Freshness is a logistics problem, not a marketing claim. Every hour saved in transit is flavor saved.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="story-cta reveal">
+      <div class="container">
+        <h2>Taste the difference yourself</h2>
+        <a href="shop.html" class="btn btn-accent">Shop today's harvest</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>© 2026 Organic Mart. All rights reserved.</span>
+      <span>Made with real soil 🌱</span>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

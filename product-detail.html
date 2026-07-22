@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organic Shimla Apples — Organic Mart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="home.html" class="brand"><img src="./images/logo1.jpeg" class="logo1">Organic Mart</a>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="shop.html" class="active">Shop</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-box"><input type="text" placeholder="Search organic products…" aria-label="Search"><button aria-label="Search">🔍</button></div>
+        <a href="index.html" class="icon-btn" aria-label="Account">👤</a>
+        <a href="cart.html" class="icon-btn" aria-label="Cart">🛒<span class="cart-badge">0</span></a>
+        <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="menu-overlay"></div>
+  <nav class="mobile-menu">
+    <a href="home.html">Home</a><a href="shop.html">Shop</a>
+    <a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="index.html">Login</a>
+  </nav>
+
+  <main>
+    <nav class="breadcrumb container">
+      <a href="home.html">Home</a> / <a href="shop.html">Shop</a> / <span>Organic Shimla Apples</span>
+    </nav>
+
+    <section class="container product-detail-grid">
+
+      <!-- ================= GALLERY ================= -->
+      <div class="gallery">
+        <div class="img-frame gallery-main">
+          <!-- IMAGE: product-apple-main.jpg | ratio 1:1 | min 1000x1000 -->
+          <img src="images/product-apple-main.jpg" alt="Organic Shimla Apples" id="galleryMain">
+          <span class="badge badge-organic gallery-badge">Organic</span>
+        </div>
+        <div class="gallery-thumbs">
+          <!-- IMAGE: product-apple-1.jpg | ratio 1:1 | 200x200 -->
+          <button class="thumb active" data-img="images/product-apple-main.jpg"><img src="images/product-apple-1.jpg" alt="Apples view 1"></button>
+          <!-- IMAGE: product-apple-2.jpg | ratio 1:1 | 200x200 -->
+          <button class="thumb" data-img="images/product-apple-2.jpg"><img src="images/product-apple-2.jpg" alt="Apples view 2"></button>
+          <!-- IMAGE: product-apple-3.jpg | ratio 1:1 | 200x200 -->
+          <button class="thumb" data-img="images/product-apple-3.jpg"><img src="images/product-apple-3.jpg" alt="Apples close-up"></button>
+          <!-- IMAGE: product-apple-4.jpg | ratio 1:1 | 200x200 -->
+          <button class="thumb" data-img="images/product-apple-4.jpg"><img src="images/product-apple-4.jpg" alt="Apples in basket"></button>
+        </div>
+      </div>
+
+      <!-- ================= INFO ================= -->
+      <div class="product-info" data-product-card data-id="apple-shimla" data-name="Organic Shimla Apples" data-price="199" data-min-qty="1" data-max-qty="10">
+        <p class="product-cat mono">Fruits · Himachal Pradesh</p>
+        <h1>Organic Shimla Apples</h1>
+        <div class="rating-row">
+          <span class="stars">⭐⭐⭐⭐<span style="opacity:.3">⭐</span></span>
+          <span class="mono">4.2 (48 reviews)</span>
+        </div>
+        <p class="freshness mono">Harvested: Today · Cold-chain free</p>
+
+        <div class="price-block">
+          <span class="price-current mono" data-line-total>₹199</span>
+          <span class="price-old mono">₹249</span>
+          <span class="badge badge-sale">20% off</span>
+        </div>
+
+        <p class="product-desc">Crisp, tart-sweet apples from a single family orchard in Himachal Pradesh. Picked by hand, packed within hours, never cold-stored for more than two days.</p>
+
+        <div class="qty-row">
+          <span>Quantity (kg)</span>
+          <div class="qty-stepper">
+            <button data-step="-1" aria-label="Decrease quantity">−</button>
+            <span class="qty-value mono">1</span>
+            <button data-step="1" aria-label="Increase quantity">+</button>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+          <button class="btn btn-outline">♡ Wishlist</button>
+        </div>
+
+        <ul class="trust-list">
+          <li>🚚 Free delivery on orders over ₹999</li>
+          <li>🛡️ Not fresh? Full refund, no questions</li>
+          <li>🌿 Certified by India Organic (NPOP)</li>
+        </ul>
+
+        <!-- ================= TABS ================= -->
+        <div class="info-tabs">
+          <div class="info-tab-buttons">
+            <button class="tab-btn active" data-tab="nutrition">Nutrition</button>
+            <button class="tab-btn" data-tab="sourcing">Sourcing</button>
+            <button class="tab-btn" data-tab="reviews">Reviews</button>
+          </div>
+          <div class="tab-panel active" data-panel="nutrition">
+            <ul class="nutrition-list">
+              <li><span>Calories</span><span class="mono">52 kcal /100g</span></li>
+              <li><span>Fiber</span><span class="mono">2.4g /100g</span></li>
+              <li><span>Vitamin C</span><span class="mono">8% DV</span></li>
+              <li><span>Sugar</span><span class="mono">10.4g /100g</span></li>
+            </ul>
+          </div>
+          <div class="tab-panel" data-panel="sourcing">
+            <p>Grown at 1,800m elevation by the Thakur family farm, certified organic since 2014. No synthetic pesticides, drip-irrigated, hand-picked at peak ripeness.</p>
+          </div>
+          <div class="tab-panel" data-panel="reviews">
+            <div class="review-item">
+              <strong>Rohit K.</strong> <span class="stars">⭐⭐⭐⭐⭐</span>
+              <p>Best apples I've had delivered — genuinely crisp, not mealy.</p>
+            </div>
+            <div class="review-item">
+              <strong>Sana A.</strong> <span class="stars">⭐⭐⭐⭐<span style="opacity:.3">⭐</span></span>
+              <p>Great taste, a couple were slightly bruised in transit.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RELATED ================= -->
+    <section class="container related-section">
+      <h2>You might also like</h2>
+      <div class="product-grid related-grid">
+        <article class="product-card" data-product-card data-id="banana" data-name="Organic Bananas" data-price="59" data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb"><img src="images/product-banana.jpg" alt="Bananas"></div>
+          <p class="product-cat mono">Fruits</p><h3 class="product-name">Organic Bananas (dozen)</h3>
+          <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+          <div class="price-row"><span class="price-current mono" data-line-total>₹59</span></div>
+          <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+        </article>
+        <article class="product-card" data-product-card data-id="grapes" data-name="Green Seedless Grapes" data-price="120" data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb"><img src="images/product-grapes.jpg" alt="Grapes"></div>
+          <p class="product-cat mono">Fruits</p><h3 class="product-name">Green Seedless Grapes</h3>
+          <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+          <div class="price-row"><span class="price-current mono" data-line-total>₹120</span></div>
+          <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+        </article>
+        <article class="product-card" data-product-card data-id="mango" data-name="Alphonso Mangoes" data-price="349" data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb"><img src="images/product-mango.jpg" alt="Mangoes"></div>
+          <p class="product-cat mono">Fruits</p><h3 class="product-name">Alphonso Mangoes (box of 6)</h3>
+          <div class="qty-stepper"><button data-step="-1">−</button><span class="qty-value mono">1</span><button data-step="1">+</button></div>
+          <div class="price-row"><span class="price-current mono" data-line-total>₹349</span></div>
+          <button class="btn btn-primary add-btn" data-add-to-cart>Add to Cart</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>© 2026 Organic Mart. All rights reserved.</span>
+      <span>Made with real soil 🌱</span>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>

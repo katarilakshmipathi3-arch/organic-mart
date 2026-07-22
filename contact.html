@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Feedback — Organic Mart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="home.html" class="brand"><img src="./images/logo1.jpeg" class="logo1">Organic Mart</a>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="index.html" class="icon-btn" aria-label="Account">👤</a>
+        <a href="cart.html" class="icon-btn" aria-label="Cart">🛒<span class="cart-badge">0</span></a>
+        <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="menu-overlay"></div>
+  <nav class="mobile-menu">
+    <a href="home.html">Home</a><a href="shop.html">Shop</a>
+    <a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="index.html">Login</a>
+  </nav>
+
+  <main class="container contact-page">
+    <div class="contact-head reveal">
+      <span class="eyebrow">We read everything</span>
+      <h1>Get in touch</h1>
+      <p>Questions, complaints, compliments — all of it goes to a real person, not a ticket queue.</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <!-- ================= CONTACT INFO ================= -->
+      <div class="contact-info reveal">
+        <div class="info-card">
+          <span class="info-icon">📍</span>
+          <h4>Warehouse & Sorting Facility</h4>
+          <p>Plot 14, Kothapet Market Yard, Hyderabad, Telangana</p>
+        </div>
+        <div class="info-card">
+          <span class="info-icon">📞</span>
+          <h4>Customer Care</h4>
+          <p>+91 90000 12345 · 7am – 9pm, every day</p>
+        </div>
+        <div class="info-card">
+          <span class="info-icon">✉️</span>
+          <h4>Email</h4>
+          <p>hello@organicmart.in</p>
+        </div>
+        <div class="social-row contact-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Facebook">📘</a>
+        </div>
+      </div>
+
+      <!-- ================= FEEDBACK FORM ================= -->
+      <div class="feedback-form-wrap reveal">
+        <form id="feedbackForm" novalidate>
+          <div class="form-grid-2">
+            <div>
+              <label for="fbName">Name</label>
+              <input id="fbName" type="text" placeholder="Your name" required>
+            </div>
+            <div>
+              <label for="fbEmail">Email</label>
+              <input id="fbEmail" type="email" placeholder="you@email.com" required>
+            </div>
+          </div>
+
+          <label for="fbSubject">Subject</label>
+          <select id="fbSubject" required>
+            <option value="" disabled selected>What's this about?</option>
+            <option>Order issue</option>
+            <option>Product quality</option>
+            <option>Delivery feedback</option>
+            <option>App / website bug</option>
+            <option>Something else</option>
+          </select>
+
+          <label>How would you rate your last order?</label>
+          <div class="star-rating" id="starRating">
+            <button type="button" data-star="1">★</button>
+            <button type="button" data-star="2">★</button>
+            <button type="button" data-star="3">★</button>
+            <button type="button" data-star="4">★</button>
+            <button type="button" data-star="5">★</button>
+          </div>
+          <input type="hidden" id="ratingValue" value="0">
+
+          <label for="fbMessage">Message</label>
+          <textarea id="fbMessage" rows="5" placeholder="Tell us what happened…" required></textarea>
+
+          <button type="submit" class="btn btn-primary feedback-submit">Send Feedback</button>
+        </form>
+
+        <!-- ================= SUCCESS STATE ================= -->
+        <div class="feedback-success" id="feedbackSuccess">
+          <div class="success-check">✓</div>
+          <h3>Thanks — that's on its way to our team.</h3>
+          <p>We typically reply within one business day.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>© 2026 Organic Mart. All rights reserved.</span>
+      <span>Made with real soil 🌱</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

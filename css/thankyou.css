@@ -1,0 +1,81 @@
+/* ============================================================
+   THANK-YOU PAGE STYLES
+   ============================================================ */
+.thankyou-page {
+  position: relative;
+  min-height: 80vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: var(--space-lg) var(--space-md);
+}
+
+.confetti-layer { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.confetti-piece {
+  position: absolute;
+  top: -20px;
+  width: 8px; height: 14px;
+  opacity: 0.9;
+  animation: confetti-fall linear forwards;
+}
+.logo1{
+  width:40px;
+  height:40px;
+  background-color:transparent
+}
+@keyframes confetti-fall {
+  to { transform: translateY(110vh) rotate(540deg); opacity: 0; }
+}
+
+.thankyou-card {
+  position: relative;
+  z-index: 2;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: var(--space-xl);
+  max-width: 540px;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+}
+.success-burst {
+  width: 76px; height: 76px;
+  border-radius: 50%;
+  background: var(--leaf);
+  color: var(--cream);
+  font-size: 2rem;
+  display: grid; place-items: center;
+  margin: 0 auto var(--space-md);
+  animation: pop-in 0.6s var(--ease-bounce);
+}
+@keyframes pop-in { from { transform: scale(0); } to { transform: scale(1); } }
+
+.thankyou-card h1 { margin: 0.6rem 0; font-size: 1.7rem; }
+.thankyou-card p { color: var(--soil); margin-bottom: var(--space-lg); }
+
+.order-timeline {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+  position: relative;
+}
+.order-timeline::before {
+  content: ""; position: absolute; top: 6px; left: 0; right: 0; height: 2px; background: var(--line); z-index: 0;
+}
+.step {
+  position: relative; z-index: 1;
+  font-size: 0.72rem;
+  color: var(--soil);
+  display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+  flex: 1;
+}
+.step .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--line); border: 2px solid var(--white); }
+.step.active .dot { background: var(--leaf); animation: pulse-dot 1.5s ease-in-out infinite; }
+@keyframes pulse-dot { 0%,100%{ box-shadow: 0 0 0 0 rgba(76,124,63,0.4); } 50%{ box-shadow: 0 0 0 6px rgba(76,124,63,0.15); } }
+
+.thankyou-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+@media (max-width: 480px) {
+  .thankyou-card { padding: var(--space-lg); }
+  .order-timeline { flex-wrap: wrap; gap: 0.8rem; }
+}
