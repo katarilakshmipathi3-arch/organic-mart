@@ -1,96 +1,566 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login — Organic Mart</title>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/auth.css">
+  <title>Organic Mart — Farm-Fresh, Delivered</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css?v=6">
+  <link rel="stylesheet" href="css/home.css?v=39">
 </head>
-<body class="auth-body">
 
-  <div class="auth-shell">
-    <!-- ================= VISUAL SIDE ================= -->
-    <div class="auth-visual">
-      <!-- IMAGE: auth-side.jpg | ratio 3:4 | min 900x1200
-           Subject: market crate of vegetables stacked, warm morning light -->
-      <div class="img-frame auth-visual-img">
-        <img src="images/auth-side.jpg" alt="Fresh produce crates">
-      </div>
-      <div class="auth-visual-overlay">
-        <span class="brand-mark">OM</span>
-        <h2>Picked at dawn.<br>At your door by noon.</h2>
-      </div>
-    </div>
+<body>
 
-    <!-- ================= FORM SIDE ================= -->
-    <div class="auth-form-side">
-      <a href="home.html" class="brand auth-brand">
-         <img src="./images/logo1.jpeg" class="logo1"> Organic Mart
+  <!-- ================= HEADER ================= -->
+  <header class="site-header fm-header">
+    <div class="container fm-topbar">
+      <a href="index.html" class="brand fm-brand">
+        <span class="fm-logo-text">Organic<em>Mart</em></span>
       </a>
 
-      <div class="auth-card reveal in-view">
-        <h1>Welcome back</h1>
-        <p class="auth-sub">Login to track orders and reorder your weekly basket.</p>
+      <nav class="fm-pill-group fm-center-nav" aria-label="Primary navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </nav>
 
-        <div class="auth-tabs">
-          <button class="tab-btn active" data-tab="username">Username</button>
-          <button class="tab-btn" data-tab="phone">Phone</button>
+      <div class="nav-actions fm-actions">
+        <div class="search-box fm-search">
+          <button aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg></button>
+          <input type="text" placeholder="Search Grocery Items..." aria-label="Search products">
         </div>
-
-        <form id="loginForm" novalidate>
-          <div class="tab-panel active" data-panel="username">
-            <label for="usernameInput">Username</label>
-            <input id="usernameInput" type="text" placeholder="yourname" autocomplete="username">
-          </div>
-          <div class="tab-panel" data-panel="phone">
-            <label for="phoneInput">Phone number</label>
-            <input id="phoneInput" type="tel" placeholder="98765 43210" autocomplete="tel">
-          </div>
-
-          <label for="passwordInput">Password</label>
-          <div class="password-field">
-            <input id="passwordInput" type="password" placeholder="Enter your password" autocomplete="current-password">
-            <button type="button" class="toggle-pw" aria-label="Show password">👁️</button>
-          </div>
-
-          <div class="form-row-between">
-            <label class="checkbox-row">
-              <input type="checkbox"><span class="checkbox-box"></span> Remember me
-            </label>
-            <a href="forgot-password.html" class="link-muted">Forgot password?</a>
-          </div>
-
-          <button type="submit" class="btn btn-primary auth-submit">Login</button>
-        </form>
-
-        <div class="divider"><span>Or continue with</span></div>
-
-        <div class="social-buttons">
-          <button class="social-btn">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="20" height="20">
-              <path fill="#DB4437" d="M24 9.5c3.2 0 6.1 1.1 8.4 3.2l6.3-6.3C34.5 2.6 29.6 0 24 0 14.8 0 6.8 5.4 3 13.3l7.8 6.1C12.6 13.1 17.8 9.5 24 9.5z"/>
-              <path fill="#DB4437" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.7-2.1 5-4.5 6.5l7 5.4c4.1-3.8 6.2-9.4 6.2-16.4z"/>
-              <path fill="#DB4437" d="M10.8 28.7c-1-2.9-1-6 0-8.9l-7.8-6.1C.7 18.3 0 21.1 0 24s.7 5.7 2 8.3l8.8-3.6z"/>
-              <path fill="#DB4437" d="M24 48c5.6 0 10.3-1.8 13.7-4.9l-7-5.4c-2 1.3-4.6 2.1-6.7 2.1-6.2 0-11.4-3.6-13.2-8.9l-8.8 3.6C6.8 42.6 14.8 48 24 48z"/>
-            </svg>
-            Google
-          </button>
-          <button class="social-btn">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20">
-              <path fill="#1877F2" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.019 4.388 11.006 10.125 11.927v-8.437H7.078v-3.49h3.047V9.413c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953h-1.514c-1.492 0-1.956.926-1.956 1.874v2.25h3.328l-.532 3.49h-2.796V24C19.612 23.079 24 18.092 24 12.073z"/>
-            </svg>
-            Facebook
-          </button>
-        </div>
-
-        <p class="auth-switch">Don't have an account? <a href="signup.html"><strong>Sign up</strong></a></p>
+        <a href="cart.html" class="fm-action-pill" aria-label="Cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="8" cy="21" r="1" />
+            <circle cx="19" cy="21" r="1" />
+            <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+          </svg>
+          <span>Cart</span>
+          <span class="cart-badge">0</span>
+        </a>
+        <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
       </div>
     </div>
-  </div>
+  </header>
 
-  <script src="js/main.js"></script>
-  <script src="js/auth.js"></script>
+  <div class="menu-overlay"></div>
+  <nav class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">Our Story</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="fm-hero-section">
+      <div class="fm-hero-card">
+        <div class="container fm-hero-inner">
+          <span class="fm-delivery-badge">Same-Day Delivery</span>
+
+          <div class="fm-wordmark" aria-hidden="true">OrganicMart</div>
+
+          <svg class="fm-sparkle fm-sparkle-1" width="22" height="22" viewBox="0 0 24 24" fill="#84e852"
+            aria-hidden="true">
+            <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" />
+          </svg>
+          <svg class="fm-sparkle fm-sparkle-2" width="22" height="22" viewBox="0 0 24 24" fill="#84e852"
+            aria-hidden="true">
+            <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" />
+          </svg>
+
+          <div class="fm-hero-left">
+            <h1 class="fm-hero-title">Fresh from Farms<br>to Your Door</h1>
+            <p class="fm-hero-sub">Shop from thousands of farm-fresh fruits, vegetables, dairy, and daily essentials at
+              unbeatable prices.</p>
+            <a href="shop.html" class="fm-shop-cta">
+              <span>Shop Now</span>
+              <span class="fm-cta-circle" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </span>
+            </a>
+          </div>
+
+          <div class="fm-hero-center">
+            <img src="images/hero-girl.png?v=2"
+              alt="Organic Mart shopper holding fresh organic vegetables and groceries">
+          </div>
+
+          <a href="shop.html?cat=vegetables" class="fm-featured-card">
+            <div class="fm-featured-img">
+              <img src="images/fresh-veg-basket.jpg" alt="Fresh Vegetables Basket">
+            </div>
+            <div class="fm-featured-info">
+              <strong>Fresh Vegetables</strong>
+              <div class="fm-featured-price">
+                <span class="mono">From ₹45</span>
+                <span class="fm-featured-cat">Organic</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5-COLUMN FEATURE STRIP ================= -->
+    <section class="container fm-features reveal-stagger reveal">
+      <div class="fm-feature-pill">
+        <div class="fm-feature-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+          </svg>
+        </div>
+        <div>
+          <strong>Peak Quality</strong>
+          <span>See the season's best</span>
+        </div>
+      </div>
+
+      <div class="fm-feature-pill">
+        <div class="fm-feature-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path
+              d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+            <path d="m3.3 7 8.7 5 8.7-5" />
+            <path d="M12 22V12" />
+          </svg>
+        </div>
+        <div>
+          <strong>New Products</strong>
+          <span>Fresh daily arrivals</span>
+        </div>
+      </div>
+
+      <div class="fm-feature-pill">
+        <div class="fm-feature-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+          </svg>
+        </div>
+        <div>
+          <strong>Flash Savings</strong>
+          <span>Last chance! Save big</span>
+        </div>
+      </div>
+
+      <div class="fm-feature-pill">
+        <div class="fm-feature-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+            <path d="M15 18H9" />
+            <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+            <circle cx="17" cy="18" r="2" />
+            <circle cx="7" cy="18" r="2" />
+          </svg>
+        </div>
+        <div>
+          <strong>Delivery Pass</strong>
+          <span>Free same-day delivery</span>
+        </div>
+      </div>
+
+      <div class="fm-feature-pill">
+        <div class="fm-feature-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+        </div>
+        <div>
+          <strong>100% Organic</strong>
+          <span>NPOP certified farms</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SHOP BY CATEGORIES ================= -->
+    <section class="container fm-categories-section">
+      <div class="fm-section-header reveal">
+        <h2>Shop By Categories</h2>
+      </div>
+      <div class="fm-category-grid reveal-stagger reveal">
+        <a href="shop.html?cat=vegetables" class="fm-cat-card fm-cat-1">
+          <div class="fm-cat-img"><img src="images/fresh-veg-basket.jpg" alt="Fresh Vegetables"></div>
+          <h4>Fresh Vegetables</h4>
+          <span>23 Products</span>
+        </a>
+        <a href="shop.html?cat=fruits" class="fm-cat-card fm-cat-2">
+          <div class="fm-cat-img"><img src="images/cat-fruits-cutout.jpg" alt="Fresh Fruits"></div>
+          <h4>Fruits</h4>
+          <span>18 Products</span>
+        </a>
+        <a href="shop.html?cat=dairy" class="fm-cat-card fm-cat-3">
+          <div class="fm-cat-img"><img src="images/cat-dairy-cutout.jpg" alt="Dairy and Eggs"></div>
+          <h4>Dairy &amp; Eggs</h4>
+          <span>08 Products</span>
+        </a>
+        <a href="shop.html?cat=grains" class="fm-cat-card fm-cat-4">
+          <div class="fm-cat-img"><img src="images/cat-grains-cutout.jpg" alt="Grains and Pulses"></div>
+          <h4>Grains &amp; Pulses</h4>
+          <span>12 Products</span>
+        </a>
+        <a href="shop.html?cat=spices" class="fm-cat-card fm-cat-5">
+          <div class="fm-cat-img"><img src="images/cat-spices-cutout.jpg" alt="Spices and Masala"></div>
+          <h4>Spices &amp; Masala</h4>
+          <span>09 Products</span>
+        </a>
+        <a href="shop.html?cat=seasonal" class="fm-cat-card fm-cat-6">
+          <div class="fm-cat-img"><img src="images/cat-seasonal-cutout.jpg" alt="Seasonal Picks"></div>
+          <h4>Seasonal Picks</h4>
+          <span>13 Products</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= TODAY'S FRESH PICKS ================= -->
+    <section class="container featured-section">
+      <div class="fm-section-header reveal">
+        <h2>Today's Fresh Picks</h2>
+        <a href="shop.html" class="fm-show-all">
+          <span>Show All</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="product-grid reveal-stagger reveal">
+        <article class="product-card" data-product-card data-id="apple-shimla" data-name="Organic Shimla Apples"
+          data-price="199" data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <img src="images/fp-apple.jpg" alt="Organic Shimla Apples">
+          </div>
+          <h3 class="product-name">Organic Shimla Apples</h3>
+          <p class="product-cat">Local Farmers</p>
+          <div class="price-row">
+            <span class="price-current" data-line-total>₹199</span>
+          </div>
+          <button class="btn fm-add-btn add-btn" data-add-to-cart>+ Add to Cart</button>
+        </article>
+
+        <article class="product-card" data-product-card data-id="banana" data-name="Fresh Bananas" data-price="59"
+          data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <img src="images/fp-banana.jpg" alt="Fresh Bananas">
+          </div>
+          <h3 class="product-name">Fresh Bananas</h3>
+          <p class="product-cat">Local Farmers</p>
+          <div class="price-row">
+            <span class="price-current" data-line-total>₹59</span>
+          </div>
+          <button class="btn fm-add-btn add-btn" data-add-to-cart>+ Add to Cart</button>
+        </article>
+
+        <article class="product-card" data-product-card data-id="grapes" data-name="Seedless Green Grapes"
+          data-price="120" data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <img src="images/fp-grapes.jpg" alt="Seedless Green Grapes">
+          </div>
+          <h3 class="product-name">Seedless Green Grapes</h3>
+          <p class="product-cat">Local Farmers</p>
+          <div class="price-row">
+            <span class="price-current" data-line-total>₹120</span>
+          </div>
+          <button class="btn fm-add-btn add-btn" data-add-to-cart>+ Add to Cart</button>
+        </article>
+
+        <article class="product-card" data-product-card data-id="mango" data-name="Fresh Alphonso Mangoes"
+          data-price="349" data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <img src="images/cat-seasonal-cutout.jpg" alt="Fresh Alphonso Mangoes">
+          </div>
+          <h3 class="product-name">Fresh Alphonso Mangoes</h3>
+          <p class="product-cat">Local Farmers</p>
+          <div class="price-row">
+            <span class="price-current" data-line-total>₹349</span>
+          </div>
+          <button class="btn fm-add-btn add-btn" data-add-to-cart>+ Add to Cart</button>
+        </article>
+
+        <article class="product-card" data-product-card data-id="cauliflower" data-name="Cauliflower" data-price="45"
+          data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <img src="images/fp-cauliflower.jpg" alt="Cauliflower">
+          </div>
+          <h3 class="product-name">Cauliflower</h3>
+          <p class="product-cat">Local Farmers</p>
+          <div class="price-row">
+            <span class="price-current" data-line-total>₹45</span>
+          </div>
+          <button class="btn fm-add-btn add-btn" data-add-to-cart>+ Add to Cart</button>
+        </article>
+
+        <article class="product-card" data-product-card data-id="fresh-vegetables" data-name="Fresh Vegetables Basket"
+          data-price="45" data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <img src="images/fresh-veg-basket.jpg" alt="Fresh Vegetables Basket">
+          </div>
+          <h3 class="product-name">Fresh Vegetables Basket</h3>
+          <p class="product-cat">Local Farmers</p>
+          <div class="price-row">
+            <span class="price-current" data-line-total>₹45</span>
+          </div>
+          <button class="btn fm-add-btn add-btn" data-add-to-cart>+ Add to Cart</button>
+        </article>
+
+        <article class="product-card" data-product-card data-id="cow-milk" data-name="Fresh A2 Cow Milk" data-price="89"
+          data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <img src="images/fp-milk.jpg" alt="Fresh A2 Cow Milk">
+          </div>
+          <h3 class="product-name">Fresh A2 Cow Milk</h3>
+          <p class="product-cat">Local Farmers</p>
+          <div class="price-row">
+            <span class="price-current" data-line-total>₹89</span>
+          </div>
+          <button class="btn fm-add-btn add-btn" data-add-to-cart>+ Add to Cart</button>
+        </article>
+
+        <article class="product-card" data-product-card data-id="eggs" data-name="Farm Eggs" data-price="110"
+          data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <img src="images/fp-eggs.jpg" alt="Farm Eggs">
+          </div>
+          <h3 class="product-name">Farm Eggs</h3>
+          <p class="product-cat">Local Farmers</p>
+          <div class="price-row">
+            <span class="price-current" data-line-total>₹110</span>
+          </div>
+          <button class="btn fm-add-btn add-btn" data-add-to-cart>+ Add to Cart</button>
+        </article>
+
+        <article class="product-card" data-product-card data-id="brown-rice" data-name="Organic Whole Grains"
+          data-price="135" data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <img src="images/cat-grains-cutout.jpg" alt="Organic Whole Grains">
+          </div>
+          <h3 class="product-name">Organic Whole Grains</h3>
+          <p class="product-cat">Local Farmers</p>
+          <div class="price-row">
+            <span class="price-current" data-line-total>₹135</span>
+          </div>
+          <button class="btn fm-add-btn add-btn" data-add-to-cart>+ Add to Cart</button>
+        </article>
+
+        <article class="product-card" data-product-card data-id="moong-dal" data-name="Organic Moong Dal"
+          data-price="145" data-min-qty="1" data-max-qty="10">
+          <div class="img-frame product-thumb">
+            <img src="images/fp-moongdal.jpg" alt="Organic Moong Dal">
+          </div>
+          <h3 class="product-name">Organic Moong Dal</h3>
+          <p class="product-cat">Local Farmers</p>
+          <div class="price-row">
+            <span class="price-current" data-line-total>₹145</span>
+          </div>
+          <button class="btn fm-add-btn add-btn" data-add-to-cart>+ Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= STORY STRIP ================= -->
+    <section class="container story-strip reveal">
+      <div class="story-strip-grid">
+        <img src="images/story-broccoli.png" class="fm-story-broccoli" alt="" aria-hidden="true">
+        <div class="story-img">
+          <img src="images/story-basket.png?v=2" alt="Freshly harvested organic vegetables basket">
+        </div>
+        <div class="story-copy">
+          <h2>We skip the warehouse.<br>Delivered daily.</h2>
+          <p>Ours leaves the farm the same morning it's picked — everything you need straight to your door.</p>
+          <a href="about.html" class="btn fm-story-cta">
+            <span>Read our story</span>
+            <span class="fm-story-circle" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="container testimonial-section">
+      <div class="section-head reveal">
+        <span class="fm-eyebrow-pill">Word of mouth</span>
+        <h2>What customers say</h2>
+      </div>
+      <div class="testimonial-grid reveal-stagger reveal">
+        <blockquote class="testimonial-card">
+          <div class="fm-quote-mark" aria-hidden="true">“</div>
+          <div class="fm-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"The tomatoes actually taste like tomatoes. I didn't think that was still possible from a delivery app.
+            Everything arrives crisp and fresh."</p>
+          <div class="fm-review-author">
+            <div class="fm-avatar-badge" aria-hidden="true">PR</div>
+            <div><strong>Priya R.</strong><span>Hyderabad</span></div>
+          </div>
+        </blockquote>
+
+        <blockquote class="testimonial-card fm-review-featured">
+          <div class="fm-quote-mark" aria-hidden="true">“</div>
+          <div class="fm-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"Delivery in under 40 minutes and the eggs were genuinely free-range, not just labeled that way. Easily the
+            best farm-direct grocery service in town."</p>
+          <div class="fm-review-author">
+            <div class="fm-avatar-badge" aria-hidden="true">KM</div>
+            <div><strong>Karthik M.</strong><span>Hyderabad</span></div>
+          </div>
+        </blockquote>
+
+        <blockquote class="testimonial-card">
+          <div class="fm-quote-mark" aria-hidden="true">“</div>
+          <div class="fm-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"Cancelled my supermarket subscription after a month. The price difference isn't even that big — the
+            quality and freshness are unmatched."</p>
+          <div class="fm-review-author">
+            <div class="fm-avatar-badge" aria-hidden="true">AS</div>
+            <div><strong>Anjali S.</strong><span>Secunderabad</span></div>
+          </div>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ================= APP / CTA BANNER ================= -->
+    <section class="container fm-app-band reveal">
+      <div class="fm-app-card">
+        <div class="fm-app-copy">
+          <h2>Ready To Fill Your Cart With Freshness?</h2>
+          <p>Shop farm-fresh groceries, daily essentials, and exclusive deals delivered straight to your door.</p>
+          <div class="fm-store-row">
+            <a href="shop.html" class="fm-store-btn" aria-label="Download on the App Store">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+              <span><small>Download on the</small><strong>App Store</strong></span>
+            </a>
+            <a href="shop.html" class="fm-store-btn" aria-label="Get it on Google Play">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.81 1.81 0 0 1-.46-1.22V3.034c0-.465.174-.901.46-1.22zm1.41-.822 11.4 6.57-2.67 2.67-8.73-9.24zm12.48 7.194 2.86 1.648c.82.473.82 1.66 0 2.132l-2.86 1.648-2.94-2.714 2.94-2.714zm-1.08 6.082-11.4 6.57 8.73-9.24 2.67 2.67z"/></svg>
+              <span><small>GET IT ON</small><strong>Google Play</strong></span>
+            </a>
+          </div>
+        </div>
+        <div class="fm-app-phones" aria-hidden="true">
+          <div class="fm-phone fm-phone-back">
+            <div class="fm-phone-notch"></div>
+            <div class="fm-phone-screen fm-phone-screen-light">
+              <div class="fm-phone-bar"><span>Organic<em>Mart</em></span></div>
+              <div class="fm-phone-search">Search grocery items...</div>
+              <div class="fm-phone-promo">
+                <strong>All Products Are Available For Purchase</strong>
+                <img src="images/fresh-veg-basket.jpg" alt="">
+              </div>
+            </div>
+          </div>
+          <div class="fm-phone fm-phone-front">
+            <div class="fm-phone-notch"></div>
+            <div class="fm-phone-screen">
+              <div class="fm-phone-bar"><span>Organic<em>Mart</em></span></div>
+              <div class="fm-phone-search">Search grocery items...</div>
+              <div class="fm-phone-hero">
+                <strong>OrganicMart</strong>
+                <span>Shop farm-fresh fruits, vegetables &amp; daily essentials.</span>
+                <span class="fm-phone-btn">Shop Now &rsaquo;</span>
+                <img src="images/hero-girl.png?v=2" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer fm-white-footer">
+    <div class="container footer-grid fm-footer-grid">
+      <div class="fm-footer-brand">
+        <a href="index.html" class="fm-footer-logo">Organic<span>Mart</span></a>
+        <p>Skip the long lines and heavy bags, we'll handle the delivery for you.</p>
+        <div class="fm-pay-grid" aria-label="Accepted payment methods">
+          <span class="fm-pay-badge fm-pay-upi">UPI</span>
+          <span class="fm-pay-badge fm-pay-visa">VISA</span>
+          <span class="fm-pay-badge fm-pay-mc">Mastercard</span>
+          <span class="fm-pay-badge fm-pay-gpay">G Pay</span>
+          <span class="fm-pay-badge fm-pay-rupay">RuPay</span>
+          <span class="fm-pay-badge fm-pay-paytm">Paytm</span>
+        </div>
+      </div>
+      <div>
+        <h4>Main Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="shop.html?cat=vegetables">Vegetables</a></li>
+          <li><a href="shop.html?cat=fruits">Fruits</a></li>
+          <li><a href="shop.html?cat=dairy">Dairy &amp; Eggs</a></li>
+          <li><a href="shop.html?cat=grains">Grains &amp; Pulses</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">Same-Day Delivery</a></li>
+          <li><a href="about.html">Partner Farms</a></li>
+          <li><a href="contact.html">Feedback</a></li>
+          <li><a href="cart.html">Your Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Information</h4>
+        <ul class="fm-contact-list">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Hyderabad, Telangana</span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+91 40 2345 6789</span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>hello@organicmart.in</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom fm-footer-bottom">
+      <span>&copy; 2026 OrganicMart. All rights reserved.</span>
+      <a href="about.html">Privacy Policy</a>
+      <a href="contact.html">Terms &amp; Conditions</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=2"></script>
+  <script src="js/cart.js?v=2"></script>
+  <script>
+    document.getElementById("newsletterForm")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      showToast("Subscribed! Check your inbox.", "success");
+      e.target.reset();
+    });
+  </script>
 </body>
+
 </html>

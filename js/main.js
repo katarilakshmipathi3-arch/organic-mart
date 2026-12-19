@@ -164,7 +164,7 @@ window.showToast = function (message, type = "success") {
   }
   const toast = document.createElement("div");
   toast.className = `toast ${type}`;
-  toast.innerHTML = `<span>${type === "success" ? "🌿" : "⚠️"}</span><span>${message}</span>`;
+  toast.innerHTML = `<span>${type === "success" ? "✓" : "!"}</span><span>${message}</span>`;
   stack.appendChild(toast);
   setTimeout(() => {
     toast.classList.add("leaving");

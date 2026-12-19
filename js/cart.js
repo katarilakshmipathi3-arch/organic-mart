@@ -16,6 +16,7 @@ const OrganicCart = (() => {
   function saveCart(cart) {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(cart));
     refreshBadges();
+    window.dispatchEvent(new CustomEvent("organic-cart-updated"));
   }
 
   function addItem(item) {
@@ -79,12 +80,57 @@ document.addEventListener("DOMContentLoaded", () => {
     const minQty = parseInt(card.dataset.minQty || "1", 10);
     const maxQty = parseInt(card.dataset.maxQty || "20", 10);
 
+    // Inline card quantity pill for FreshMart-style cards without .qty-stepper
+    let inlineQtyEl = null;
+    if (!qtyValue && addBtn) {
+      inlineQtyEl = document.createElement("div");
+      inlineQtyEl.className = "fm-card-qty";
+      inlineQtyEl.style.display = "none";
+      inlineQtyEl.innerHTML = `
+        <button type="button" data-card-dec aria-label="Decrease quantity">−</button>
+        <span data-card-qty-label>1 in Cart</span>
+        <button type="button" data-card-inc aria-label="Increase quantity">+</button>
+      `;
+      addBtn.insertAdjacentElement("afterend", inlineQtyEl);
+
+      inlineQtyEl.querySelector("[data-card-dec]").addEventListener("click", () => {
+        const current = OrganicCart.getCart().find(i => i.id === card.dataset.id);
+        if (!current) return;
+        if (current.qty <= 1) {
+          OrganicCart.removeItem(card.dataset.id);
+        } else {
+          OrganicCart.updateQty(card.dataset.id, current.qty - 1);
+        }
+      });
+
+      inlineQtyEl.querySelector("[data-card-inc]").addEventListener("click", () => {
+        const current = OrganicCart.getCart().find(i => i.id === card.dataset.id);
+        if (!current) return;
+        OrganicCart.updateQty(card.dataset.id, Math.min(maxQty, current.qty + 1));
+      });
+    }
+
+    function syncInlineCardState() {
+      if (!inlineQtyEl || !addBtn) return;
+      const inCart = OrganicCart.getCart().find(i => i.id === card.dataset.id);
+      if (inCart && inCart.qty > 0) {
+        addBtn.style.display = "none";
+        inlineQtyEl.style.display = "flex";
+        inlineQtyEl.querySelector("[data-card-qty-label]").textContent = `${inCart.qty} in Cart`;
+      } else {
+        addBtn.style.display = "";
+        inlineQtyEl.style.display = "none";
+      }
+    }
+
     function render() {
+      if (!qtyValue) return;
       const qty = parseInt(qtyValue.textContent, 10);
       if (lineTotal) lineTotal.textContent = `₹${(qty * unitPrice).toFixed(0)}`;
     }
 
     decBtn?.addEventListener("click", () => {
+      if (!qtyValue) return;
       const qty = Math.max(minQty, parseInt(qtyValue.textContent, 10) - 1);
       qtyValue.textContent = qty;
       pulse(qtyValue);
@@ -92,6 +138,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     incBtn?.addEventListener("click", () => {
+      if (!qtyValue) return;
       const qty = Math.min(maxQty, parseInt(qtyValue.textContent, 10) + 1);
       qtyValue.textContent = qty;
       pulse(qtyValue);
@@ -99,12 +146,13 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     addBtn?.addEventListener("click", () => {
-      const qty = parseInt(qtyValue.textContent, 10);
+      const qty = qtyValue ? parseInt(qtyValue.textContent, 10) : 1;
+      const thumbImg = card.querySelector(".product-thumb img")?.getAttribute("src") || "";
       OrganicCart.addItem({
         id: card.dataset.id,
         name: card.dataset.name,
         price: unitPrice,
-        image: card.dataset.image || "",
+        image: card.dataset.image || thumbImg,
         qty
       });
       showToast(`${card.dataset.name} added to cart`, "success");
@@ -112,6 +160,8 @@ document.addEventListener("DOMContentLoaded", () => {
       setTimeout(() => addBtn.classList.remove("added"), 700);
     });
 
+    window.addEventListener("organic-cart-updated", syncInlineCardState);
+    syncInlineCardState();
     render();
   });
 

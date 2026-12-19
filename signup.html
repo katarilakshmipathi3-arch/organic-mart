@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sign Up — Organic Mart</title>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/base.css?v=6">
   <link rel="stylesheet" href="css/auth.css">
 </head>
 <body class="auth-body">
@@ -24,7 +24,7 @@
     </div>
 
     <div class="auth-form-side">
-      <a href="home.html" class="brand auth-brand">
+      <a href="index.html" class="brand auth-brand">
         <span class="brand-mark">OM</span> Organic Mart
       </a>
 
@@ -42,7 +42,7 @@
           <label for="signupPassword">Password</label>
           <div class="password-field">
             <input id="signupPassword" type="password" placeholder="Create a password" autocomplete="new-password" minlength="8" required>
-            <button type="button" class="toggle-pw" aria-label="Show password">👁️</button>
+            <button type="button" class="toggle-pw" aria-label="Show password">Show</button>
           </div>
           <div class="password-strength" data-strength>
             <span></span><span></span><span></span>
@@ -51,7 +51,7 @@
           <label for="confirmPassword">Confirm password</label>
           <div class="password-field">
             <input id="confirmPassword" type="password" placeholder="Re-enter your password" autocomplete="new-password" required>
-            <button type="button" class="toggle-pw" aria-label="Show password">👁️</button>
+            <button type="button" class="toggle-pw" aria-label="Show password">Show</button>
           </div>
           <p class="field-error" data-match-error>Passwords don't match</p>
 
@@ -88,7 +88,7 @@
     </div>
   </div>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=2"></script>
   <script src="js/auth.js"></script>
 </body>
 </html>

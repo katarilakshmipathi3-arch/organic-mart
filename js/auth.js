@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const input = btn.previousElementSibling;
       const show = input.type === "password";
       input.type = show ? "text" : "password";
-      btn.textContent = show ? "🙈" : "👁️";
+      btn.textContent = show ? "Hide" : "Show";
     });
   });
 
@@ -70,7 +70,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   const loginForm = document.getElementById("loginForm");
-  if (loginForm) fakeSubmit(loginForm, "home.html", "Welcome back!");
+  if (loginForm) fakeSubmit(loginForm, "index.html", "Welcome back!");
 
   const signupForm = document.getElementById("signupForm");
   if (signupForm) {
@@ -82,6 +82,6 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
       }
     });
-    fakeSubmit(signupForm, "home.html", "Account created — welcome to Organic Mart!");
+    fakeSubmit(signupForm, "index.html", "Account created — welcome to Organic Mart!");
   }
 });
