@@ -227,14 +227,14 @@ h2 {
 
 .fm-wordmark {
   position: absolute;
-  top: 24px;
+  top: 38px;
   left: 50%;
   transform: translateX(-50%);
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(3.8rem, 11.4vw, 10.4rem);
-  line-height: 0.94;
-  letter-spacing: -0.025em;
+  font-size: clamp(5.5rem, 16.5vw, 16.5rem);
+  line-height: 0.92;
+  letter-spacing: -0.03em;
   color: #7ee84b;
   white-space: nowrap;
   user-select: none;
@@ -244,14 +244,14 @@ h2 {
 
 .fm-delivery-badge {
   position: absolute;
-  top: 22px;
-  right: 11%;
+  top: 66px;
+  right: 13.5%;
   transform: rotate(-14deg);
   background: #7ee84b;
   color: #064430;
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   font-weight: 700;
-  padding: 0.38rem 0.95rem;
+  padding: 0.4rem 1rem;
   border-radius: 999px;
   z-index: 3;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
@@ -259,18 +259,20 @@ h2 {
 
 .fm-sparkle {
   position: absolute;
+  width: 43px;
+  height: 43px;
   z-index: 2;
   pointer-events: none;
 }
 
 .fm-sparkle-1 {
-  top: 195px;
-  left: 8%;
+  top: 280px;
+  left: 5.5%;
 }
 
 .fm-sparkle-2 {
-  top: 190px;
-  right: 8%;
+  top: 270px;
+  right: 5.5%;
 }
 
 .fm-hero-left {
@@ -339,7 +341,9 @@ h2 {
 }
 
 .fm-hero-center img {
-  max-height: clamp(460px, 72vh, 660px);
+  max-width: none;
+  max-height: none;
+  height: clamp(540px, 82vh, 780px);
   width: auto;
   display: block;
   object-fit: contain;
@@ -1333,7 +1337,7 @@ h2 {
   .fm-hero-inner {
     grid-template-columns: 1fr;
     text-align: center;
-    padding: 5.5rem 1.25rem 2rem;
+    padding: 6.5rem 1.25rem 2rem;
     gap: 1.5rem;
   }
 
@@ -1358,6 +1362,7 @@ h2 {
   }
 
   .fm-hero-center img {
+    height: 320px;
     max-height: 320px;
   }
 
@@ -1368,9 +1373,11 @@ h2 {
   }
 
   .fm-delivery-badge {
-    right: 5%;
-    top: 12px;
+    right: 6%;
+    top: 82px;
+    transform: none;
     font-size: 0.72rem;
+    padding: 0.3rem 0.85rem;
   }
 
   .product-grid {
